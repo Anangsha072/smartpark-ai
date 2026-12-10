@@ -1,0 +1,6 @@
+2026-12-08 11:33:25,901 - INFO - Starting SmartPark AI
+2026-12-08 11:40:54,271 - WARNING - Processing interrupted by user
+2026-12-08 14:26:18,685 - INFO - Starting SmartPark AI
+2026-12-08 14:26:19,250 - INFO - HTTP Request: HEAD https://huggingface.co/rfonod/geo-trax/resolve/main/geotrax_hbb_yolov8s_1920_v1.pt "HTTP/1.1 302 Found"
+2026-12-08 14:26:19,251 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-08 14:34:21,704 - INFO - Processing completed successfully
