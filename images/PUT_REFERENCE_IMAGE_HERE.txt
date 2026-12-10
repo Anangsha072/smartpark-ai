@@ -1,0 +1,1 @@
+Place the same parking-lot reference image used to mark your slots in this folder.

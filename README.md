@@ -1,4 +1,4 @@
-# SmartPark AI – Intelligent Parking Slot Detection and Availability Monitoring
+﻿# SmartPark AI – Intelligent Parking Slot Detection and Availability Monitoring
 
 SmartPark AI is a computer vision-based parking management system that detects vehicles in parking areas and determines parking-slot availability using a pretrained YOLO-based aerial vehicle detection model.
 
@@ -335,3 +335,4 @@ GitHub: [Anangsha072](https://github.com/Anangsha072)
 ---
 
 *SmartPark AI – Making parking management smarter through computer vision.*
+

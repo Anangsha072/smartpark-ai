@@ -1,0 +1,43 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Downloaded model weights
+*.pt
+*.pth
+*.onnx
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+
+uploads/*
+!uploads/.gitkeep
+
+reports/*
+!reports/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
