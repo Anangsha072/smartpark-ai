@@ -170,10 +170,9 @@ The system also generates CSV and JSON reports containing parking analysis resul
 
 ## Demo
 
-Watch the parking slot detection output:
+### SmartPark AI – Parking Slot Detection
 
-[▶ View Processed Parking Video](demo/parking_result.gif)
-
+![SmartPark AI Parking Detection Demo](demo/parking_result.gif)
 ## Installation and Setup
 
 ### Prerequisites
