@@ -172,7 +172,7 @@ The system also generates CSV and JSON reports containing parking analysis resul
 
 Watch the parking slot detection output:
 
-[▶ View Processed Parking Video](demo/parking_result.mp4)
+[▶ View Processed Parking Video](demo/parking_result.gif)
 
 ## Installation and Setup
 
