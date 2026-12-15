@@ -320,6 +320,9 @@ The following are example result fields returned by the parking analysis:
 - Vehicle detection performance depends on video quality, camera angle, lighting, and vehicle visibility.
 - Occupancy calculations depend on the accuracy of vehicle detections and slot coordinates.
 - The reported availability is an algorithmic estimate and should be validated against actual parking conditions.
+- Vehicle departure detection depends on persistent tracking IDs and may be affected by occlusion, temporary detection failures, or ID switches.
+- A vehicle disappearing from the camera view does not always indicate an actual departure; a configurable confirmation period is used to reduce false departure events.
+- Departure detection is limited to vehicles successfully associated with annotated parking slots.
 
 ## Future Improvements
 
@@ -330,6 +333,9 @@ The following are example result fields returned by the parking analysis:
 - Store parking history and availability records in PostgreSQL.
 - Add parking analytics and historical availability visualizations.
 - Implement user authentication and parking management features.
+- Improve vehicle tracking and departure detection using ByteTrack.
+- Enhance parking-slot occupancy updates using persistent vehicle tracking IDs.
+- Implement event-based notifications when vehicles enter or leave parking spaces.
 
 ## Author
 
